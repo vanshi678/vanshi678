@@ -52,7 +52,7 @@ OPEN TO  : Collabs and new quests
  
 <div align="center">
  
-<img src="https://skillicons.dev/icons?i=react,js,tailwind,nodejs,java,py,mongodb,git,aws,vscode&perline=10&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,js,tailwind,nodejs,java,py,mongodb,git,aws&perline=9&theme=dark"/>
  
 </div>
  
@@ -61,7 +61,7 @@ OPEN TO  : Collabs and new quests
 | **LVL 1** | Web Dev | React, JavaScript, Tailwind CSS |
 | **LVL 2** | Backend | Node.js, Java, MongoDB |
 | **LVL 3** | Machine Learning | Python (in progress) |
-| **BONUS** | Tools | Git, AWS, VS Code |
+| **BONUS** | Tools | Git, AWS |
  
 <br/>
  
@@ -118,8 +118,8 @@ OPEN TO  : Collabs and new quests
 <div align="center">
  
 <a href="https://github.com/vanshi678"><img src="https://img.shields.io/badge/GitHub-vanshi678-2A1245?style=for-the-badge&logo=github&logoColor=white&labelColor=FF4FA3"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-connect-2A1245?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5B2A86"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-say_hi-2A1245?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B79CFF"/></a>
+<a href="https://www.linkedin.com/in/vanshika-asati-532787394/"><img src="https://img.shields.io/badge/LinkedIn-connect-2A1245?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5B2A86"/></a>
+<a href="mailto:hello.vanshi1234@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-2A1245?style=for-the-badge&logo=gmail&logoColor=white&labelColor=B79CFF"/></a>
  
 <br/><br/>
  
