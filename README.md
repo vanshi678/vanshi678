@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=24&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=700&height=50&lines=Hi%2C+I'm+Vanshika!+%E2%9C%BF;Student+%40+Birla+Institute+of+Technology;Building%2C+learning+and+levelling+up+one+commit+at+a+time"/>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=24&duration=3200&pause=900&color=4ADE80&center=true&vCenter=true&width=800&height=50&lines=Hi%2C+I'm+Vanshika!+%E2%9C%BF;Student+%40+Birla+Institute+of+Technology;Levelling+up+one+commit+at+a+time"/>
 
 <br/>
 
