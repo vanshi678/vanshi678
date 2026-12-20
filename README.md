@@ -1,6 +1,6 @@
 <!-- Vanshika's arcade-night GitHub profile -->
  
-<img src="assets/banner.svg" width="100%" alt="Vanshika - arcade start screen"/>
+<img src="assets/banner-green.svg" width="100%" alt="Vanshika - arcade start screen"/>
  
 <div align="center">
  
